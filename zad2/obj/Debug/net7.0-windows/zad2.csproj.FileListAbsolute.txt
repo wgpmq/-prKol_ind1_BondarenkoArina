@@ -1,0 +1,17 @@
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_BondarenkoArina\zad2\bin\Debug\net7.0-windows\zad2.exe
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_BondarenkoArina\zad2\bin\Debug\net7.0-windows\zad2.deps.json
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_BondarenkoArina\zad2\bin\Debug\net7.0-windows\zad2.runtimeconfig.json
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_BondarenkoArina\zad2\bin\Debug\net7.0-windows\zad2.dll
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_BondarenkoArina\zad2\bin\Debug\net7.0-windows\zad2.pdb
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_BondarenkoArina\zad2\obj\Debug\net7.0-windows\zad2.csproj.AssemblyReference.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_BondarenkoArina\zad2\obj\Debug\net7.0-windows\zad2.Form1.resources
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_BondarenkoArina\zad2\obj\Debug\net7.0-windows\zad2.csproj.GenerateResource.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_BondarenkoArina\zad2\obj\Debug\net7.0-windows\zad2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_BondarenkoArina\zad2\obj\Debug\net7.0-windows\zad2.AssemblyInfoInputs.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_BondarenkoArina\zad2\obj\Debug\net7.0-windows\zad2.AssemblyInfo.cs
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_BondarenkoArina\zad2\obj\Debug\net7.0-windows\zad2.csproj.CoreCompileInputs.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_BondarenkoArina\zad2\obj\Debug\net7.0-windows\zad2.dll
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_BondarenkoArina\zad2\obj\Debug\net7.0-windows\refint\zad2.dll
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_BondarenkoArina\zad2\obj\Debug\net7.0-windows\zad2.pdb
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_BondarenkoArina\zad2\obj\Debug\net7.0-windows\zad2.genruntimeconfig.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_BondarenkoArina\zad2\obj\Debug\net7.0-windows\ref\zad2.dll
